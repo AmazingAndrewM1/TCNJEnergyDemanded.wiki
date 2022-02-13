@@ -9,4 +9,7 @@ Determine the estimated energy demanded and corresponding energy cost of each of
 - By April 25th: Implement Python Flask for user interface. Including implementing all different use cases. 
 
 ### Artifacts
+## Energy Demand View Diagram
 ![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2b/UseCase1.jpg)
+## General Statistics View Diagram
+![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2b/UseCase2.jpg)
