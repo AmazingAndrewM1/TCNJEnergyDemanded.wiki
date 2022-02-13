@@ -5,7 +5,7 @@ Determine the estimated energy demanded and corresponding energy cost of each of
 
 ## Purpose
 To provide the TCNJ Sustainability team an easily accessible way to view data about the energy consumption of TCNJ buildings. 
-Our database will eliminate trivial and redundant data found in the Sustainability team's current method of viewing data (excel) . Our database will be linked to a user interface that is easy to use.
+Our database will eliminate trivial and redundant data found in the Sustainability team's current method of viewing data (excel). Our database will be linked to a user interface that is easy to use.
 
 ## Milestones:
 - By March 6th: Develop a visual ER diagram with appropriate entities, attributes, and relationships
