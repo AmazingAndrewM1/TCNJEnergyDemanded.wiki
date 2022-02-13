@@ -3,6 +3,8 @@
 ## Problem Statement:
 Determine the estimated energy demanded and corresponding energy cost of each of the buildings on TCNJ campus. 
 
+## Purpose
+
 ## Milestones:
 - By March 6th: Develop a visual ER diagram with appropriate entities, attributes, and relationships
 - By April 6th: Construct Tables in PostgreSQL and queries in SQL
