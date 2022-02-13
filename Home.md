@@ -17,3 +17,5 @@ Our database will eliminate trivial and redundant data found in the Sustainabili
 ![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2b/UseCase1.jpg)
 ## General Statistics View Diagram
 ![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2b/UseCase2.jpg)
+
+## ER Diagram (For Stage III)
