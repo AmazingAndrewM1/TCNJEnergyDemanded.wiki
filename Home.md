@@ -13,6 +13,10 @@ Our database will eliminate trivial and redundant data found in the Sustainabili
 - By April 25th: Implement Python Flask for user interface. Including implementing all different use cases. 
 
 ## Artifacts
+## 2a
+https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2a/2a_Proposal_Paper.pdf 
+## 2b 
+https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2b/2b_Proposal_Paper.pdf
 ## Energy Demand View Diagram
 ![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2b/UseCase1.jpg)
 ## General Statistics View Diagram
