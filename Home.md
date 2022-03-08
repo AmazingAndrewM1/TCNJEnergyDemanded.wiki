@@ -18,7 +18,7 @@ Our database will eliminate trivial and redundant data found in the Sustainabili
 ## 2b 
 [2b Proposal Paper](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2b/2b_Proposal_Paper.pdf)
 ## Stage 3
-[Stage-3 Mid-Semester Presentation](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2b/2b_Proposal_Paper.pdf)
+[Stage-3 Mid-Semester Presentation](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/3/MidSemester%20Presentation.pdf)
 
 [Stage-3 Mid-Semester Report](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/3/Midsemester%20Project%20Report.pdf)
 ## Energy Demand View Diagram
