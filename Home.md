@@ -23,4 +23,4 @@ https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2b/2b_Proposal_Pa
 ![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2b/UseCase2.jpg)
 
 ## ER Diagram (For Stage III)
-![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/ER%20Diagram.drawio.pdf)
+[Project Presentation](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/ER%20Diagram.drawio.pdf "Project Presentation PDF")
