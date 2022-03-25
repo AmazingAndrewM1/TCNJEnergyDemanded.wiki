@@ -9,8 +9,10 @@ Our database will eliminate trivial and redundant data found in the Sustainabili
 
 ## Milestones:
 - By March 6th: Develop a visual ER diagram with appropriate entities, attributes, and relationships
+- By March 25th: Update ER Diagram with stakeholder feedback and normalize our relational schema to Boyce-Codd Normal Form
+- By March 27th: Create virtual tables and create a set of SQL queries that satisfies transaction requirements
 - By April 6th: Construct Tables in PostgreSQL and queries in SQL
-- By April 25th: Implement Python Flask for user interface. Including implementing all different use cases. 
+- By April 25th: Implement Python Flask for user interface. Including implementing all different use cases
 
 ## Artifacts
 ## 2a
@@ -29,3 +31,6 @@ Our database will eliminate trivial and redundant data found in the Sustainabili
 ## Database Model (For Stage III)
 
 ![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/3/ER_Diagram.png)
+
+## Stage IV  
+ 
