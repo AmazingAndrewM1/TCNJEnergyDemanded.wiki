@@ -33,4 +33,5 @@ Our database will eliminate trivial and redundant data found in the Sustainabili
 ![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/3/ER_Diagram.png)
 
 ## Stage IV  
- 
+![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/4/StageIV_ER_Diagram.png)
+![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/4/StageIV_relationalSchema.png)
