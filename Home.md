@@ -13,6 +13,8 @@ Our database will eliminate trivial and redundant data found in the Sustainabili
 - By March 27th: Create virtual tables and create a set of SQL queries that satisfies transaction requirements
 - By April 6th: Construct Tables in PostgreSQL and queries in SQL
 - By April 25th: Implement Python Flask for user interface. Including implementing all different use cases
+- By May 1st: Slideshow with final products.
+- By May 6th: Finalized product. 
 
 ## Artifacts
 ## 2a
