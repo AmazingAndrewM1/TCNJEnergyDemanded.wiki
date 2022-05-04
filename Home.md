@@ -1,4 +1,4 @@
-# Welcome to the CAB Energy Demand Project wiki!
+# Welcome to the CAB Energy Demand Project Wiki!
 
 ## Problem Statement:
 Determine the estimated energy demanded and corresponding energy cost of each of the buildings on TCNJ campus. 
@@ -42,6 +42,7 @@ Our database will eliminate trivial and redundant data found in the Sustainabili
 
 ## Stage Va
 [Stage-5 Report](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/5a/Stage_Va.pdf)
-
 ![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/5a/ER_Diagram_5a.png)
 ![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/5a/Relation_Schema_5a.png)
+
+## Stage VII
