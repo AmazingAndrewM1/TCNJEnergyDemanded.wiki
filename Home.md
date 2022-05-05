@@ -47,6 +47,6 @@ Our database will eliminate trivial and redundant data found in the Sustainabili
 ![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/5a/Relation_Schema_5a.png)
 
 ## Stage VI
-[Stage-VII Report](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/7/Final%20Report%20StageVII.pdf)
+[Stage-VI Report](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/7/Final%20Report%20StageVII.pdf)
 
-[Stage-VII Presentation](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/7/EDG%20Presentation.pdf)
+[Stage-VI Presentation](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/7/EDG%20Presentation.pdf)
