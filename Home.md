@@ -18,7 +18,7 @@ Our database will eliminate trivial and redundant data found in the Sustainabili
 
 ## Artifacts
 ## 2a
-[2a Proposal Paper](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2a/2a_Proposal_Paper.pdf)
+[2a Proposal Paper](https://github.com/saraaly01/EnergyDemandDB/blob/main/doc/2a/2a_Proposal_Paper.pdf)
 ## 2b 
 [2b Proposal Paper](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2b/2b_Proposal_Paper.pdf)
 ## Stage 3
